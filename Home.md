@@ -20,7 +20,7 @@
 |  21  |  22  |  23  |  24  |  25  |  26  | 27  |
 |  28  |  29  |  30  |      |      |      |      |
 
-## 주간 스프린트
-|   1주차   |   2주차   |  
+## Phase
+|   Phase1   |   Phase2  |  
 |:---------:|:---------:|
-| [스프린트1](https://github.com/9oormthon-univ/2025_SEASONTHON_TEAM_78_FE/wiki/스프린트1) | 스프린트2 |
+| [Phase1](https://github.com/9oormthon-univ/2025_SEASONTHON_TEAM_78_FE/wiki/Phase1) | Phase2 |
