@@ -6,8 +6,8 @@
 </details>
 
 <details>
-    <summary>스프린트</summary>
+    <summary>Phase</summary>
 
-- [스프린트1](https://github.com/9oormthon-univ/2025_SEASONTHON_TEAM_78_FE/wiki/스프린트1)
+- [Phase1](https://github.com/9oormthon-univ/2025_SEASONTHON_TEAM_78_FE/wiki/Phase1)
 
 </details>
