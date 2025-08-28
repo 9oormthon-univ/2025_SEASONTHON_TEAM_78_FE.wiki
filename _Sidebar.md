@@ -8,6 +8,6 @@
 <details>
     <summary>Phase</summary>
 
-- [Phase1](https://github.com/9oormthon-univ/2025_SEASONTHON_TEAM_78_FE/wiki/phase1)
+- [Phase1](https://github.com/9oormthon-univ/2025_SEASONTHON_TEAM_78_FE/wiki/Phase1)
 
 </details>
