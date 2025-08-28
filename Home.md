@@ -12,7 +12,7 @@
 |  3  |   4  |   5  |   6  |   7  |   8  |  9  |
 |  10  |   11  |   12  |   13  |   14  |   15  | 16 |
 |  17  |   18  |   19  |   20  |   21  |   22  |  23  |
-|  24  |   25  |   26  |   27  |   28  |   [29](https://github.com/E1I4-Petmily/FRONTEND/wiki/2025.08.29)   |  30   |
+|  24  |   25  |   26  |   27  |   28  |   [29](https://github.com/9oormthon-univ/2025_SEASONTHON_TEAM_78_FE/wiki/2025.08.29)   |  30   |
 |  31  |      |      |      |      |        |       |
 
 ### 9월
@@ -27,4 +27,4 @@
 ## 주간 스프린트
 |   1주차   |   2주차   |  
 |:---------:|:---------:|
-| [스프린트1](https://github.com/E1I4-Petmily/FRONTEND/wiki/스프린트1) | 스프린트2 |
+| [스프린트1](https://github.com/9oormthon-univ/2025_SEASONTHON_TEAM_78_FE/wiki/스프린트1) | 스프린트2 |
