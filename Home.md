@@ -1,7 +1,7 @@
 # Minimo FrontEnd
-| [김현진 ()](https://github.com/) | [이재연 (Jaeyeon-23)](https://github.com/Jaeyeon-23) |
+| [김현진 (BZzzzi)](https://github.com/BZzzzi) | [이재연 (Jaeyeon-23)](https://github.com/Jaeyeon-23) |
 |:--------------------------------------:|:------------------------------------:|
-| ![김현진의 프로필 사진]() | ![이재연의 프로필 사진](https://avatars.githubusercontent.com/u/200900585?v=4) |
+| ![김현진의 프로필 사진](https://avatars.githubusercontent.com/u/153487098?v=4) | ![이재연의 프로필 사진](https://avatars.githubusercontent.com/u/200900585?v=4) |
 
 ## 데일리 스크럼
 
