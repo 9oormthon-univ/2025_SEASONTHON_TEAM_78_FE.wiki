@@ -8,13 +8,13 @@
 ### 8월
 |  일  |  월  |  화  |  수  |  목  |  금  |  토  |
 |:----:|:----:|:----:|:----:|:----:|:----:|:----:|
-|  24  |   25  |   26  |   27  |   28  |   [29](https://github.com/9oormthon-univ/2025_SEASONTHON_TEAM_78_FE/wiki/2025.08.29)   |  30   |
-|  31  |      |      |      |      |        |       |
+|  24  |   25  |   26  |   27  |   28  |   [29](https://github.com/9oormthon-univ/2025_SEASONTHON_TEAM_78_FE/wiki/2025.08.29)   |  [30](https://github.com/9oormthon-univ/2025_SEASONTHON_TEAM_78_FE/wiki/2025.08.30)      |
+|  [31](https://github.com/9oormthon-univ/2025_SEASONTHON_TEAM_78_FE/wiki/2025.08.31)     |      |      |      |      |        |       |
 
 ### 9월
 |  일  |  월  |  화  |  수  |  목  |  금  |  토  |
 |:----:|:----:|:----:|:----:|:----:|:----:|:----:|
-|     |  1   |   2  |   3  |   4  |   5  |  6  |
+|     |  [1](https://github.com/9oormthon-univ/2025_SEASONTHON_TEAM_78_FE/wiki/2025.09.01)     |  [2](https://github.com/9oormthon-univ/2025_SEASONTHON_TEAM_78_FE/wiki/2025.09.02)  |   [3](https://github.com/9oormthon-univ/2025_SEASONTHON_TEAM_78_FE/wiki/2025.09.03)  |   [4](https://github.com/9oormthon-univ/2025_SEASONTHON_TEAM_78_FE/wiki/2025.09.04)  |   [5](https://github.com/9oormthon-univ/2025_SEASONTHON_TEAM_78_FE/wiki/2025.09.05)  |  6  |
 |  7  |   8  |   9  |  10  |  11  |  12  | 13  |
 |  14  |  15  |  16  |  17  |  18  |  19  | 20  |
 |  21  |  22  |  23  |  24  |  25  |  26  | 27  |
